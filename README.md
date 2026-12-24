@@ -1,81 +1,67 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00ff00&height=200&section=header&text=Mohamed%20Habib%20M%27SAHEL&fontSize=60&fontAlignY=35&desc=Flutter%20and%20Node.js%20Developer&descAlignY=55&descSize=20&animation=fadeIn" width="100%"/>
-</div>
+<a href="https://mohamedhabibmsahel.github.io/portfolio-mohamed-habib-msahel/">
+  <img src="images/banner.webp" width="100%" alt="I build Flutter apps, and the backends they run on. A phone turning through five apps: Librairie Le Bosphore, Bosphore Statistics, Bosphore Dispatching, Le Bosphore RH and Visites Équipe." />
+</a>
 
-<h2 align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00FF00&center=true&vCenter=true&width=600&lines=Crafting+Legendary+Digital+Experiences;Flutter+%26+Node.js+Expert;Specializing+in+MySQL+%26+MongoDB;Building+High-Performance+Apps" alt="Typing SVG" /></a>
-</h2>
+# I take business apps from first screen to App Store release
 
-<p align="center">
-  <em>A skilled software engineer from Tunisia, turning coffee into code and ideas into high-performance applications.</em>
-</p>
+I'm Mohamed Habib Msahel, a mobile engineer in Tunis. I write the Flutter app, the Node.js API and the database behind it, so you deal with one person for the whole product. I work in English, French and Arabic.
 
----
+**[Try the live demos](https://mohamedhabibmsahel.github.io/portfolio-mohamed-habib-msahel/)** &nbsp;·&nbsp; **[Tell me about your project](mailto:msahel.medhabib@gmail.com?subject=Freelance%20project)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/mohamed-habib-msahel/)**
 
-### 🚀 What I'm Building
-- 💻 Currently working on an **Easy Dispatching System** (Full-stack logistics & warehouse management platform).
-- 📱 Developing a **Mobile Inventory Scanner** using Flutter and Zebra SDK.
-- 🌐 Building my ultimate **HabibOS Portfolio** — a cinematic hacker terminal experience.
-- 🔒 Maintaining a **JWT + OAuth2 Auth Microservice** with refresh token rotation.
+## Five apps on the App Store
 
----
+Built at Microzed Tunisie (formerly Le Bosphore). The code is private, so each picture opens a case study. The screens show sample data.
 
-### 💻 Tech Arsenal
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://mohamedhabibmsahel.github.io/portfolio-mohamed-habib-msahel/projects/librairie-le-bosphore"><img src="images/librairie.webp" width="100%" alt="Librairie Le Bosphore on a phone" /></a>
+      <b>Librairie Le Bosphore</b><br />
+      Catalogue, orders and push notifications for a bookstore chain.<br />
+      <a href="https://apps.apple.com/tn/app/librairie-le-bosphore/id6784185155">App Store</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://mohamedhabibmsahel.github.io/portfolio-mohamed-habib-msahel/projects/bosphore-statistics"><img src="images/statistics.webp" width="100%" alt="Bosphore Statistics on a phone" /></a>
+      <b>Bosphore Statistics</b><br />
+      Sales dashboards for managers, with Excel files made on the phone.<br />
+      <a href="https://apps.apple.com/tn/app/bosphore-statistics/id6788696519">App Store</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://mohamedhabibmsahel.github.io/portfolio-mohamed-habib-msahel/projects/bosphore-dispatching"><img src="images/dispatching.webp" width="100%" alt="Bosphore Dispatching on a phone" /></a>
+      <b>Bosphore Dispatching</b><br />
+      Barcode scanning and delivery tracking that keep working offline.<br />
+      <a href="https://apps.apple.com/tn/app/bosphore-dispatching/id6783056595">App Store</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://mohamedhabibmsahel.github.io/portfolio-mohamed-habib-msahel/projects/le-bosphore-rh"><img src="images/rh.webp" width="100%" alt="Le Bosphore RH on a phone" /></a>
+      <b>Le Bosphore RH</b><br />
+      HR on mobile: GPS clock-in, leave, documents and staff records.<br />
+      <a href="https://apps.apple.com/tn/app/le-bosphore-rh/id6797465768">App Store</a> · <a href="https://play.google.com/store/apps/details?id=tn.microzed.bosphorerh">Google Play</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://mohamedhabibmsahel.github.io/portfolio-mohamed-habib-msahel/projects/visites-equipe"><img src="images/visites.webp" width="100%" alt="Visites Équipe on a phone" /></a>
+      <b>Visites Équipe</b><br />
+      Supplier visits planned, scored and discussed, with voice calls.<br />
+      <a href="https://apps.apple.com/tn/app/visites-%C3%A9quipe/id6846070073">App Store</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://mohamedhabibmsahel.github.io/portfolio-mohamed-habib-msahel/town"><img src="images/town.webp" width="100%" alt="A small 3D seaside town at sunset" /></a>
+      <b>My 3D town</b><br />
+      Run around my projects as an astronaut, in your browser.<br />
+      <a href="https://mohamedhabibmsahel.github.io/portfolio-mohamed-habib-msahel/town">Play</a>
+    </td>
+  </tr>
+</table>
 
-<div align="center">
-  
-**Core Technologies**<br>
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
-<img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" />
+## What I can build for you
 
-<br>**Databases**<br>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+- **A mobile app, start to release.** One Flutter codebase for iOS and Android, including the App Store submission.
+- **Apps for teams in the field.** Barcode scanning, GPS and Zebra handhelds, with local storage for places without a signal.
+- **APIs and real-time backends.** Node.js, Express, MySQL or MariaDB, Redis and Socket.io, documented with Swagger.
+- **Dashboards and reporting.** Charts that are readable on a phone, and Excel export.
 
-<br>**Other Tools**<br>
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+## Have an app in mind?
 
-</div>
-
----
-
-### 🏆 Featured Projects
-
-| Project | Description | Tech Stack |
-|---------|-------------|------------|
-| **HabibOS Portfolio** | A cinematic hacker terminal experience with Matrix rain, interactive shell, and Web Audio. | `Next.js` `TypeScript` `React` `Framer Motion` |
-| **Easy Dispatching System** | Full-stack logistics platform with real-time tracking, RBAC, and optimized workflows. | `Node.js` `React` `PostgreSQL` `Flutter` |
-| **Mobile Inventory Scanner** | Industrial barcode scanner app for Zebra devices with multi-zone offline sync. | `Flutter` `Dart` `Zebra SDK` `SQLite` |
-| **API Gateway & Rate Limiter** | Custom API gateway with request routing, token bucket rate limiting, and circuit breakers. | `Node.js` `Redis` `Nginx` `Docker` `Prometheus` |
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mohamedhabibmsahel&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mohamedhabibmsahel&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" width="48%" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedhabibmsahel&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" width="48%" />
-</div>
-
----
-
-<div align="center">
-  <a href="https://linkedin.com/in/mohamedhabibmsahel"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/mohamedhabibmsahel"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</div>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00ff00&height=100&section=footer" width="100%"/>
-</p>
+Send a few lines to **[msahel.medhabib@gmail.com](mailto:msahel.medhabib@gmail.com?subject=Freelance%20project)**: what the app should do, who will use it, and when you need it.
