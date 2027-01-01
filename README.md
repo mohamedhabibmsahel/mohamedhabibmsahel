@@ -4,13 +4,13 @@
 
 # I take business apps from first screen to App Store release
 
-I'm Mohamed Habib Msahel, a mobile engineer in Tunis. I write the Flutter app, the Node.js API and the database behind it, so you deal with one person for the whole product. I work in English, French and Arabic.
+I'm Mohamed Habib Msahel, a Full-Stack Developer in Tunis. I build the Flutter app, the Node.js API and the database behind it, so you can deal with one person for the whole product. I work in English, French and Arabic.
 
 **[Try the live demos](https://mohamedhabibmsahel.github.io/portfolio-mohamed-habib-msahel/)** &nbsp;·&nbsp; **[Tell me about your project](mailto:msahel.medhabib@gmail.com?subject=Freelance%20project)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/mohamed-habib-msahel/)**
 
 ## Five apps on the App Store
 
-Built at Microzed Tunisie (formerly Le Bosphore). The code is private, so each picture opens a case study. The screens show sample data.
+Built at Microzed Tunisie (formerly Le Bosphore), alone or in a team. With a Zebra stock-counting app, that makes six Flutter apps and 241 screens. The code is private, so each picture opens a case study. The screens show sample data.
 
 <table>
   <tr>
@@ -43,7 +43,7 @@ Built at Microzed Tunisie (formerly Le Bosphore). The code is private, so each p
     <td width="33%" valign="top">
       <a href="https://mohamedhabibmsahel.github.io/portfolio-mohamed-habib-msahel/projects/visites-equipe"><img src="images/visites.webp" width="100%" alt="Visites Équipe on a phone" /></a>
       <b>Visites Équipe</b><br />
-      Supplier visits planned, scored and discussed, with voice calls.<br />
+      Supplier visits planned, scored and discussed, with voice calls. I built the Flutter app and the push and call parts of the API.<br />
       <a href="https://apps.apple.com/tn/app/visites-%C3%A9quipe/id6846070073">App Store</a>
     </td>
     <td width="33%" valign="top">
@@ -59,7 +59,7 @@ Built at Microzed Tunisie (formerly Le Bosphore). The code is private, so each p
 
 - **A mobile app, start to release.** One Flutter codebase for iOS and Android, including the App Store submission.
 - **Apps for teams in the field.** Barcode scanning, GPS and Zebra handhelds, with local storage for places without a signal.
-- **APIs and real-time backends.** Node.js, Express, MySQL or MariaDB, Redis and Socket.io, documented with Swagger.
+- **APIs and real-time backends.** Node.js, Express, MySQL or MariaDB, Redis and Socket.io, documented with Swagger. For a team-built POS and finance backend, I wrote the statistics and reporting API.
 - **Dashboards and reporting.** Charts that are readable on a phone, and Excel export.
 
 ## Have an app in mind?
